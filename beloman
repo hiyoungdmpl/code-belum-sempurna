@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Kopi - Nikmati Aroma dan Rasa Terbaik</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+            background-image: url('https://attached-assets--nauvalfirmansya.replit.app'); 
+            background-size: cover;
+            background-attachment: fixed;
+            background-repeat: no-repeat;
+        }
+        header {
+            background: linear-gradient(); 
+            color: white;
+            text-align: center;
+            padding: 100px 20px;
+            position: relative;
+        }
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+        }
+        header p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+        .hero-image {
+            background-image: url('https://image2url.com/r2/default/images/1770225455281-cb81704d-3823-497c-aa97-72fd4b4e6903.png');
+            background-size: cover;
+            background-position: center;
+            height: 605px;
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: -1;
+            opacity: 0.7;
+        }
+        section {
+            padding: 50px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.9); /* Latar putih transparan */
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .menu {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .item {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            margin: 20px;
+            padding: 20px;
+            text-align: center;
+            width: 300px;
+            transition: transform 0.3s;
+            cursor: pointer; /* Menunjukkan bisa diklik */
+        }
+        .item:hover {
+            transform: translateY(-10px);
+        }
+        .item img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .item h3 {
+            margin: 15px 0;
+            color: #8b4513; /* Warna coklat */
+        }
+        .cta {
+            background: #d2b48c; /* Warna krem kopi */
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 1.5em;
+        }
+        .cta a {
+            color: white;
+            text-decoration: none;
+            background: #8b4513;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: background 0.3s;
+        }
+        .cta a:hover {
+            background: #654321;
+        }
+        footer {
+            background: #333;
+            color: rgb(215, 187, 29);
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* Styling untuk Modal */
+        .modal {
+            display: none; /* Hidden by default */
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.7); /* Overlay gelap */
+            animation: fadeIn 0.3s ease-in-out;
+        }
+        .modal-content {
+            background-color: white;
+            margin: 10% auto;
+            padding: 20px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+        .modal-content img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+        .modal-content h3 {
+            color: #8b4513;
+            margin-bottom: 15px;
+        }
+        .modal-content p {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+        }
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        .close:hover {
+            color: black;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        /* Responsif untuk modal */
+        @media (max-width: 768px) {
+            .modal-content {
+                width: 90%;
+                margin: 20% auto;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="hero-image"></div>
+        <h1>Selamat Datang di Rumah Jajan dan Ngopi</h1>
+        <p>Perum Griya Asri A4 No 1 | Purwakarta Jawa Barat </p>
+          <p>Revervasi +6282298409626 </p>
+    </header>
+
+    <section id="about">
+        <h2>Tentang Kami</h2>
+        <p>.......</p>
+    </section>
+
+    <section id="menu-tenant1">
+        <h2>PEMADAN KELAPARAN</h2>
+        <div class="menu">
+            <div class="item" data-img="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixz8f_AzBGTW9X_Kcm9oY4z9XpkPz_Nno2RP8HqGx1dCGF5cTapG65p7f3qhahEQ_yehWBctABoexQVvu3le8KfYxzObpimGwsocp7vFAP_gqzaEQ3hI26L_ETwxkZj63gZw204NGixKW3KKLT-5Mpm97-R4tFkBAVpMQMuNE8VVU3Rx_f7J_y9v-tQA/s617/fire-chicken-wings.jpg" data-title="Chiken Wings" data-desc="(DESKRIPSI...)">
+                <img src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEixz8f_AzBGTW9X_Kcm9oY4z9XpkPz_Nno2RP8HqGx1dCGF5cTapG65p7f3qhahEQ_yehWBctABoexQVvu3le8KfYxzObpimGwsocp7vFAP_gqzaEQ3hI26L_ETwxkZj63gZw204NGixKW3KKLT-5Mpm97-R4tFkBAVpMQMuNE8VVU3Rx_f7J_y9v-tQA/s617/fire-chicken-wings.jpg" alt="Chiken Wings">
+                <h3>Chiken Wings</h3>
+                <p>HARGA : Rp (...)</p>
+            </div>
+            <div class="item" data-img="https://media.istockphoto.com/id/1352392106/photo/dimsum-with-japanese-mentai-sauce.jpg?s=170667a&w=0&k=20&c=8f85NtzjDZOrrePY1aH_JpPCpaew4rMNWjw-ggEBwHQ" data-title="DIMSUN MENTAI" data-desc="(DESKRIPSI...)">
+                <img src="https://media.istockphoto.com/id/1352392106/photo/dimsum-with-japanese-mentai-sauce.jpg?s=170667a&w=0&k=20&c=8f85NtzjDZOrrePY1aH_JpPCpaew4rMNWjw-ggEBwHQ=" alt="DIMSUM MENTAI">
+                <h3>DIMSUM MENTAI</h3>
+                <p>HARGA : Rp (...)</p>
+            </div>
+            <div class="item" data-img="https://tse1.mm.bing.net/th/id/OIP.RaCG5CBVLUvDUVFHdtg45QHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" data-title="MIX PLATTER" data-desc="(DESKRIPSI...)">
+                <img src="https://tse1.mm.bing.net/th/id/OIP.RaCG5CBVLUvDUVFHdtg45QHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" alt="Cappuccino">
+                <h3>MIX PLATTER</h3>
+                <p>HARGA : Rp (...)</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-tenant2">
+        <h2>NASI KEBULI</h2>
+        <div class="menu">
+            <div class="item" data-img="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" data-title="Nasi Goreng" data-desc="Nasi goreng spesial dengan telur, ayam, dan sayuran segar. Harga: Rp 35.000">
+                <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ca4b?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Nasi Goreng">
+                <h3>Nasi Goreng</h3>
+                <p>Nasi goreng spesial dengan telur, ayam, dan sayuran segar.</p>
+            </div>
+            <div class="item" data-img="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" data-title="Ayam Bakar" data-desc="Ayam bakar madu dengan bumbu rempah yang meresap. Harga: Rp 40.000">
+                <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Ayam Bakar">
+                <h3>Ayam Bakar</h3>
+                <p>Ayam bakar madu dengan bumbu rempah yang meresap.</p>
+            </div>
+            <div class="item" data-img="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" data-title="Sate Ayam" data-desc="Sate ayam dengan bumbu kacang yang lezat. Harga: Rp 30.000">
+                <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Sate Ayam">
+                <h3>Sate Ayam</h3>
+                <p>Sate ayam dengan bumbu kacang yang lezat.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="menu-tenant3">
+        <h2>MIE HOTPLATE</h2>
+        <div class="menu">
+            <div class="item" data-img="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" data-title="Es Krim Vanilla" data-desc="Es krim vanilla buatan tangan dengan topping coklat. Harga: Rp 20.000">
+                <img src="https://images.unsplash.com/photo-1567206563064-6f60f40a2b57?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Es Krim Vanilla">
+                <h3>Es Krim Vanilla</h3>
+                <p>Es krim vanilla buatan tangan dengan topping coklat.</p>
+            </div>
+            <div class="item" data-img="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" data-title="Jus Mangga" data-desc="Jus mangga segar dengan tambahan madu. Harga: Rp 25.000">
+                <img src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Jus Mangga">
+                <h3>Jus Mangga</h3>
+                <p>Jus mangga segar dengan tambahan madu.</p>
+            </div>
+            <div class="item" data-img="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" data-title="Puding Coklat" data-desc="Puding coklat lembut dengan saus vanila. Harga: Rp 18.000">
+                <img src="https://images.unsplash.com/photo-1551024506-0bccd828d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80" alt="Puding Coklat">
+                <h3>Puding Coklat</h3>
+                <p>Puding coklat lembut dengan saus vanila.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="cta">
+        <p>Siap untuk menikmati pengalaman kuliner terbaik? Kunjungi kami sekarang!</p>
+        <a href="#contact">Hubungi Kami</a>
+    </div>
+
+    <footer>
+        <p>&copy; 2023 Rumah Jajan. Semua hak dilindungi.</p>
+    </footer>
+
+    <!-- Modal untuk detail item -->
+    <div id="myModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <img id="modalImg" src="" alt="">
+            <h3 id="modalTitle"></h3>
+            <p id="modalDesc"></p>
+        </div>
+    </div>
+
+    <script>
+        const items = document.querySelectorAll('.item');
+        const modal = document.getElementById('myModal');
+        const modalImg = document.getElementById('modalImg');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalDesc = document.getElementById('modalDesc');
+        const closeBtn = document.querySelector('.close');
+
+        items.forEach(item => {
+            item.addEventListener('click', () => {
+                modalImg.src = item.dataset.img;
+                modalTitle.textContent = item.dataset.title;
+                modalDesc.textContent = item.dataset.desc;
+                modal.style.display = 'block';
+            });
+        });
+
+        closeBtn.addEventListener('click', () => {
+            modal.style.display = 'none';
+        });
+
+        window.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                modal.style.display = 'none';
+            }
+        });
+    </script>
+</body>
+</html>
